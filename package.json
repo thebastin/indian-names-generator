@@ -1,0 +1,28 @@
+{
+  "name": "indian-names-generator",
+  "version": "1.0.0",
+  "description": "Generate unique names from Indian words",
+  "main": "./src/index.cjs",
+  "type": "module",
+  "module": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": ["src", "README.md", "LICENSE"],
+  "keywords": ["unique-names", "name-generator", "india", "indian", "random-name", "generator"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Sebastin (thebastin)",
+  "license": "MIT",
+    "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thebastin/indian-names-generator.git"
+  },
+  "engines": { "node": ">=20.19" }
+}
